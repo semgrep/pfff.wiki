@@ -1,0 +1,146 @@
+.. contents::
+
+=========================
+Semantic aware source code visualizer
+=========================
+
+Introduction
+=======================
+
+``codemap`` is a *semantic* aware source code visualizer. It's a X11 program
+that helps visualize, navigate, and search a large codebase. It can
+also be connected to an editor such as Emacs so that when you click
+somewhere in the codemap window it opens the appropriate file at the
+appropriate line in Emacs.
+
+As you zoom in the codebase, codemap displays more information, a little
+bit like Google Earth: you first see only the files and directories,
+and then the important classes and functions, and then the important
+statements. By leveraging results from static and dynamic analysis
+codemap can "understand" the source code it is displaying and highlight
+the important parts. This helps understand quickly code you have
+never seen before. Also like Google Earth codemap provides *layers*
+that helps seeing the codebase through different angles.
+
+See https://github.com/facebook/pfff/blob/master/main_codemap.ml
+ 
+Motivations
+=======================
+
+.. big screen, people put vertical, big codebase, small editor
+.. leverage static
+
+
+.. http://en.wikipedia.org/treemap
+
+.. split in dirs should not matter. Should see the whole code anyway.
+.. codemap abstracts away from that. Small files in many dirs, does not
+.. matter, you will see everything.
+
+Source code visualization.
+
+.. 4k really large monitors! New world.
+.. Having more real-estate pixels means you need tools that leverage
+.. those pixels. IMHO most editors and IDEs were not designed with really
+.. large screen in mind. Enter codemap (and codegraph).
+
+
+.. maximize the real-state by tiling many files and then tiling a file in
+.. multiple columns automatically. That way you can see all the code.
+
+Synopsis
+=======================
+
+The synopsis is::
+
+   $ codemap [-screen_size <int>] [-with_layers <dir>] [-with_db <db>] <dir>
+
+Make sure you have generated the ``graph_code.marshall`` is generated before hand. You can build that using the ``codegraph`` command. Please visit the [[CodeGraph | CodeGraph]] wiki for more.
+
+Screenshots
+============
+
+.. see all code! less frightening. See important func. See kinds.
+.. can zoom
+
+[[images/pfff_linux_0.01_c2.jpg|align=left]]
+
+
+.. see bad smells, can search
+[[images/pfff_ocaml_source2.jpg|align=left]]
+
+.. can see whole file ! tiling
+[[images/pfff_ocaml_source3.jpg|align=left]]
+
+Features
+=======================
+
+Code visualization
+---------------------------
+
+.. have macro and micro, but try hard to actually merge them
+.. so smooth transition!
+
+.. more macro:
+.. treemap + thumbnails
+.. color coding (see also layers), size
+
+.. more micro:
+.. important entities, bad smells,  fine grained info when use layers
+.. visual grep
+
+Code search
+---------------------------
+
+Code navigation
+---------------------------
+
+.. also editor integration!
+
+Layers
+-------------------
+
+Other features
+-------------------
+
+See [[Features#Visualization]].
+
+
+More Screenshots
+================
+
+[[images/pfff_linux_c2.jpg|align=left]]
+
+[[images/pfff_pfff_c2.jpg|align=left]]
+
+See  [[Examples]] and [[Examples2]] for screenshots of the tool applied to 
+lots of different open source projects.
+
+Internals
+=======================
+
+See [[Visualizer manual|Visual.pdf]].
+
+FAQ
+=======================
+
+How to reduce the size of specific files in the treemap?
+
+You can try to put big files in a 'big/' subdirectory. The "big"
+directory name is hardcoded in pfff code to be part of the
+"Data" category which is then artificially reduced on the treemap.
+
+You can also create a skip_list.txt file at the toplevel.
+See https://github.com/facebook/pfff/blob/master/h_program-lang/skip_code.ml
+and as an example see pfff own skip file:
+https://github.com/facebook/pfff/blob/master/skip_list.txt
+
+Related work
+=======================
+
+http://fcgp.sourceforge.net/shots.html
+
+Future work 
+=============
+
+See [[Roadmap#Visualizer]]

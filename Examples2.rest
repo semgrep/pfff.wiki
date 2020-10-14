@@ -1,0 +1,389 @@
+.. contents::
+
+===========================
+Visualization Examples 2
+===========================
+
+Introduction
+=======================
+
+Full desktop
+=======================
+
+Kde
+---------
+
+.. images/pfff_kde.jpg
+.. [[images/pfff_kde_3.jpg]]
+
+[[images/pfff_kde_c2.jpg]]
+
+Gnome
+---------
+
+
+Efuns (OCaml)
+-----------------------
+
+.. [[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns_dcolors.jpg]]
+
+[[images/pfff_efuns_after_move_c2.jpg]]
+
+Games
+=======================
+
+Quake 3
+-----------------------
+
+.. [[images/pfff_quake3.jpg]]
+
+[[images/pfff_quake3_dcolors.jpg]]
+
+Descent
+-----------------------
+
+[[images/pfff_descent.jpg]]
+
+Doom (edu)
+-----------------------
+
+[[images/pfff_doom_with_dbinfo2.jpg]]
+
+ocamldoom (OCaml)
+-----------------------
+
+.. [[images/pfff_ocamldoom_dcolors.jpg]]
+
+ocamlquake (OCaml)
+-----------------------
+
+[[images/pfff_ocamlquake_c2.jpg]]
+
+frag (Haskell)
+-----------------------
+
+[[images/pfff_frag_dcolors.jpg]]
+
+Xpilot (edu)
+-----------------------
+
+.. [[images/pfff_xpilot.jpg]]
+
+[[images/pfff_xpilot_dcolors_bl.jpg]]
+
+Gnu Go
+-----------------------
+
+[[images/pfff_gnugo_c2.jpg]]
+
+Gnu chess
+-----------------------
+
+[[images/pfff_gnuchess_c2.jpg]]
+
+chess-tomek (OCaml)
+-----------------------
+
+[[images/pfff_chess_tomek_c2.jpg]]
+
+
+
+Text processors
+=======================
+
+TeX
+-----------------------
+
+Browsers
+=======================
+
+Firefox
+-----------------------
+
+[[images/pfff_firefox.jpg]]
+
+Chromium
+-----------------------
+
+[[images/pfff_chromium.jpg]]
+
+elinks (edu?)
+-----------------------
+
+.. images/pfff_elinks.jpg
+.. images/pfff_elinks_bl.jpg
+.. [[images/pfff_elinks_bl3.jpg]]
+
+[[images/pfff_elinks_dcolors.jpg]]
+
+
+NCSA mosaic (edu)
+-----------------------
+
+.. [[images/pfff_ncsa_mosaic.jpg]]
+
+[[images/pfff_mosaic_c2.jpg]]
+
+mmm (OCaml)
+-----------------------
+
+[[images/pfff_mmm_dcolors.jpg]]
+
+
+Office
+=======================
+
+Koffice
+---------
+
+.. images/pfff_koffice.jpg
+.. [[images/pfff_koffice_3.jpg]]
+
+[[images/pfff_koffice_c2.jpg]]
+
+
+OpenOffice
+-----------
+
+[[images/pfff_open_office.jpg]]
+
+Microsoft Office
+------------------
+
+PIM
+=======================
+
+.. kdepim, evolution ? opie ?
+
+Groupware
+=======================
+
+Evolution
+-----------
+
+[[images/pfff_evolution.jpg]]
+
+
+Mono Calendar
+--------------
+
+[[images/pfff_monocalendar.jpg]]
+
+
+Art creation
+=======================
+
+Blender
+----------
+
+.. images/pfff_blender.jpg
+[[images/pfff_blender_bl.jpg]]
+
+
+Graphics
+=======================
+
+Media players
+=======================
+
+Vlc
+-----------------------
+
+.. [[images/pfff_vlc.jpg]]
+
+[[images/pfff_vlc_dcolors.jpg]]
+
+ffmpeg
+-----------------------
+
+.. [[images/pfff_ffmpeg.jpg]]
+
+[[images/pfff_ffmpeg_dcolors.jpg]]
+
+Gimp 
+-----
+
+[[images/pfff_gimp.jpg]]
+
+xmms
+-------
+
+.. images/pfff_xmms.jpg
+.. [[images/pfff_xmms_bl3.jpg]]
+
+[[images/pfff_xmms_dcolors.jpg]]
+
+
+Servers
+=======================
+
+Apache
+-----------------------
+
+[[images/pfff_apache.jpg]]
+
+Database
+=======================
+
+Mysql
+-----------------------
+
+[[images/pfff_mysql.jpg]]
+
+Postgres
+-----------------------
+
+.. images/pfff_postgres.jpg
+.. images/pfff_postgres_bl.jpg
+
+[[images/pfff_postgres_bl3.jpg]]
+
+Sqlite
+-----------------------
+
+[[images/pfff_sqlite.jpg]]
+
+Web infrastructure
+====================
+
+Hadoop
+-----------------------
+
+[[images/pfff_hadoop.jpg]]
+
+Lucene
+-----------------------
+
+[[images/pfff_lucene.jpg]]
+
+Glimpse
+-----------------------
+
+[[images/pfff_glimpse.jpg]]
+
+
+Network tools
+=======================
+
+curl
+-----------------------
+
+.. images/pfff_curl.jpg
+[[images/pfff_curl_bis_bl.jpg]]
+
+Transmission
+-----------------------
+
+.. images/pfff_transmission.jpg
+.. images/pfff_transmission_bis.jpg
+
+.. [[images/pfff_transmission_bl3.jpg]]
+
+[[images/pfff_transmission_dcolors.jpg]]
+
+
+Web framework
+=======================
+
+Rails
+-----------------------
+
+.. [[images/pfff_rails.jpg]]
+
+[[images/pfff_rails_dcolors.jpg]]
+
+Django
+---------
+
+.. [[images/pfff_django.jpg]]
+
+[[images/pfff_django_dcolors.jpg]]
+
+Igniter
+---------
+
+.. images/pfff_code_igniter.jpg
+.. [[images/pfff_codeigniter_bl.jpg]]
+
+[[images/pfff_igniter_dcolors_bl.jpg]]
+
+Web.py (edu)
+------------
+
+[[images/pfff_webpy.jpg]]
+
+ocsigen (OCaml)
+------------
+
+Other compilers/interpreters
+===============================
+
+R
+---
+
+.. images/pfff_r_project.jpg
+.. images/pfff_r_project_bl.jpg
+
+[[images/pfff_r_project_bl3.jpg]]
+
+Bigloo
+----------
+
+.. ugly images/pfff_bigloo.jpg
+
+Guile
+----------
+
+.. images/pfff_guile.jpg
+
+[[images/pfff_guile_bl.jpg]]
+
+Jikes
+-------
+
+[[images/pfff_jikes.jpg]]
+
+.. acl2
+.. images/pfff_acl2.jpg
+.. images/pfff_acl2_bl.jpg
+
+.. spin
+.. images/pfff_spin.jpg
+
+Misc
+=====
+
+Unison
+-----------------------
+
+Graphviz
+-----------------------
+
+[[images/pfff_graphviz.jpg]]
+
+Wine
+-----------------------
+
+.. images/pfff_wine.jpg
+[[images/pfff_wine_bl3.jpg]]
+
+Mame
+-----------------------
+
+.. images/pfff_mame.jpg
+
+[[images/pfff_mame_bl.jpg]]
+
+znes
+-----------------------
+
+.. images/pfff_zsnes.jpg
+
+[[images/pfff_znes_bl3.jpg]]
+
+
+Facebook
+-----------------------
+
+

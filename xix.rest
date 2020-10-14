@@ -1,0 +1,311 @@
+.. contents::
+
+=======================
+XiX
+=======================
+
+Introduction
+=======================
+
+Xix is Xix.
+
+
+Machine
+=======================
+
+.. fbellard has 3 stuff: tinyCC (and fbcc), tinyGL, qemacs 
+.. lefessant has 2 stuff: efuns desktop and efun
+.. and there is another french for the browser (mmm), wow lots
+..  of french like to write clean and small software!
+..  (but I am biased to like ocaml soft and most ocaml developers
+..   are french :) )
+.. larus could have 2: spim and singularity
+
+Spim (C) **
+-----------------------
+.. github-ized
+
+.. [[images/pfff_spim.jpg]]
+.. [[images/pfff_spim_bl3.jpg]]
+.. [[images/pfff_spim_dcolors.jpg]]
+
+[[images/pfff_spim_c2_bis.jpg]]
+
+HARM (Haskell)
+-----------------------
+.. good ?
+
+.. [[images/pfff_harm_dcolors.jpg]]
+
+[[images/pfff_harm_c2_bof.jpg]]
+
+tecs (Java)
+-----------------------
+
+.. doing the tecs project is 3 stars, but the code of the tecs simulator
+.. themselve may not be 3 stars
+
+[[images/pfff_tecs.jpg]]
+
+OS
+=======================
+
+Xv6 (C) **
+-----------------------
+.. github-ized
+
+.. [[images/pfff_xv6_with_dbinfo2.jpg]]
+.. [[images/pfff_xix_xv6_4.jpg]]
+.. [[images/pfff_xv6_dcolors.jpg]]
+
+[[images/pfff_xv6_c2.jpg]]
+
+funk (OCaml)
+-----------------------
+.. good ?
+
+.. [[images/pfff_funk_dcolors.jpg]]
+
+[[images/pfff_funk_src_c2.jpg]]
+
+Compilers
+=======================
+
+Compiler chain: Bruce Evans dev86 (C)
+---------------------------------------
+
+.. [[images/pfff_as_ld_bcc_86.jpg]]
+.. [[images/pfff_dev86_dcolors.jpg]]
+
+[[images/pfff_dev86_morecolors.jpg]]
+
+Compiler chain: Mix development kit (C)
+-----------------------------------------
+
+.. images/pfff_mdk.jpg
+.. [[images/pfff_mdk_bis_bl.jpg]]
+.. [[images/pfff_mdk_dcolors.jpg]]
+
+[[images/pfff_dev_mdk_c2.jpg]]
+
+Compiler chain: fbcc (C)
+---------------------------------------
+
+.. [[images/pfff_fbcc_dcolors_dbinfo2.jpg]]
+
+[[images/pfff_fbcc_c2.jpg]]
+
+Compiler generator: lex ?
+--------------------------------
+
+Compiler generator: byacc (C) *
+--------------------------------
+
+.. [[images/pfff_byacc_dcolors.jpg]]
+
+[[images/pfff_byacc_c2.jpg]]
+
+
+Compiler generator: burg ?
+--------------------------------
+
+Compiler C: tinyCC (C)
+-----------------------
+
+[[images/pfff_tinycc_dcolors.jpg]]
+
+Compiler C: lcc (C) *
+-----------------------
+
+.. [[images/pfff_lcc.jpg]]
+.. [[images/pfff_lcc_with_dbinfo2.jpg]]
+
+[[images/pfff_lcc_c2.jpg]]
+
+Compiler other: c-- (OCaml) *
+---------------------------------
+.. github-ized
+
+.. [[images/pfff_cminus_dcolors.jpg]]
+
+[[images/pfff_cminus_c2.jpg]]
+
+[[images/images/pfff_cmm.jpg]]
+
+Compiler other: Tiger (OCaml) **
+-----------------------------------
+.. github-ized
+
+.. [[images/pfff_tiger_ml_dcolors.jpg]]
+.. images/pfff_tiger_ml_c2.jpg
+.. images/pfff_tiger_ml_c2_with_dbinfo.jpg
+
+[[images/pfff_tiger_bis.jpg]]
+
+[[images/pfff_tiger_xix.jpg]]
+
+Compiler OCaml: Min-caml (OCaml)
+---------------------------------
+.. github-ized
+
+.. [[images/pfff_mincaml2.jpg]]
+.. [[images/pfff_mincaml.jpg]]
+.. [[images/pfff_mincaml_dcolors.jpg]]
+
+[[images/pfff_mincaml_c2.jpg]]
+
+Libraries
+=======================
+
+Lib C: dietlibc (C)
+-----------------------
+
+.. [[images/pfff_dietlibc.jpg]]
+.. [[images/pfff_dietlibc_dcolors.jpg]]
+
+[[images/pfff_dietlibc_c2.jpg]]
+
+Lib C: tinyGL (C)
+-----------------------
+
+.. [[images/pfff_tinyGL_with_dbinfo.jpg]]
+.. [[images/pfff_tinygl_c2.jpg]]
+
+[[images/pfff_tinygl_c2_bis.jpg]]
+
+Graphical display
+=======================
+
+Graphical Display: NanoX (C)
+------------------------------
+
+.. [[images/pfff_nanoX.jpg]]
+.. [[images/pfff_nanox_dcolors.jpg]]
+
+[[images/pfff_nanox_bl_c2.jpg]]
+
+Desktop: Efuns (OCaml)
+-----------------------
+
+.. [[images/pfff_efuns.jpg]]
+.. [[images/pfff_efuns_dcolors.jpg]]
+
+[[images/pfff_efuns_after_move_c2.jpg]]
+
+Editor
+=======================
+
+Qemacs (C)
+-----------------------
+
+[[images/pfff_qemacs_dcolors.jpg]]
+
+Yi (Haskell)
+-----------------------
+
+.. [[images/pfff_yi.jpg]]
+.. [[images/pfff_yi_colors.jpg]]
+.. [[images/pfff_yi_dcolors.jpg]]
+
+[[images/pfff_yi_c2.jpg]]
+
+Efun (OCaml)
+-----------------------
+
+.. [[images/pfff_efuns.jpg|align=left]]
+.. [[images/pfff_efuns_dcolors.jpg|align=left]]
+
+[[images/pfff_efuns_efuns.jpg|align=left]]
+
+Programmer Tools
+=======================
+
+Tool: Pfff (OCaml)
+-----------------------
+
+.. [[images/pfff_pfff_source.jpg]]
+.. [[images/pfff_pfff_dcolors.jpg]]
+
+[[images/pfff_pfff_c2.jpg]]
+
+Tool: camp (Haskell)
+----------------------
+
+[[images/pfff_camp.jpg]]
+
+Games
+=======================
+
+chess-tomek (OCaml) **
+-----------------------
+.. git-ized
+
+[[images/pfff_chess_tomek_c2.jpg]]
+
+doom (C)
+-----------------------
+
+[[images/pfff_doom_with_dbinfo2.jpg]]
+
+ocamldoom (OCaml)
+-----------------------
+
+[[images/pfff_ocamldoom_dcolors.jpg]]
+
+ocamlquake (OCaml)
+-----------------------
+.. seems smaller than ocamldoom :)
+
+[[images/pfff_ocamlquake_c2.jpg]]
+
+frag (Haskell)
+-----------------------
+
+[[images/pfff_frag_dcolors.jpg]]
+
+Game: Xpilot (C)
+-----------------------
+
+.. [[images/pfff_xpilot.jpg]]
+
+[[images/pfff_xpilot_dcolors_bl.jpg]]
+
+Other 
+---------
+
+.. see lang-ml/games/ and lang-haskell/games/
+
+Browser
+=======================
+
+mmm (OCaml) **
+-----------------------
+.. github-ized
+
+[[images/pfff_mmm_dcolors.jpg]]
+
+[[images/pfff_mmm.jpg]]
+
+elinks (C)
+-----------------------
+
+.. images/pfff_elinks.jpg
+.. images/pfff_elinks_bl.jpg
+.. [[images/pfff_elinks_bl3.jpg]]
+
+[[images/pfff_elinks_dcolors.jpg]]
+
+Other software
+=======================
+
+[[images/pfff_EDU.jpg]]
+
+[[images/pfff_EDU2.jpg]]
+
+[[images/pfff_all_edu_dcolors.jpg]]
+
+.. [[images/pfff_all.jpg]]
+.. [[images/pfff_all2.jpg]]
+
+[[images/pfff_all_large.jpg]]
+
