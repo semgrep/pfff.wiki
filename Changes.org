@@ -1,19 +1,276 @@
--*- org -*-
+# -*- org -*-
 
-* 0.31 (Q1 2015) ((principia parenthesis))
-extra: a lot
+* 0.42 (Q3 2020) ()
 
-** lpizer
+** internals
 
-*** support for ocaml
+*** switch to dune build system
 
-* 0.30 (Q4 2014) ((principia parenthesis), lpizer)
-extra: a lot
+** OCaml
+
+*** handle more recent features, at least parse all pfff OCaml code
+
+*** added ... and other semgrep constructs to OCaml grammar!
+can now write more complex semgrep rules, see semgrep.yml
+
+* 0.41 (Q2 2020) (IL)
+
+** GENERIC
+
+*** IL and CFG v1
+
+*** basic dataflow on IL
+
+*** basic intraprocedural dataflow-based tainting analysis on generic AST!
+
+** OCaml
+
+*** define AST in addition to existing CST (easier path towards generic AST)
+
+*** convert to generic AST
+=> semgrep support for ocaml (dogfood)
+
+** internals
+
+*** use semgrep for CI!
+
+*** use ppx_deriving instead of ocamltarzan for the dumpers
+no more meta_ast_xxx.ml
+
+* 0.40 (Q1 2020) (Go/Ruby parsers, better Java/C++ parsers, generic naming)
+
+** introducing lang_go/
+parser ported from yacc grammar in official Go repository.
+
+** introducing lang_ruby/
+parser ported from Diamond-back Ruby, including its intermediate-language
+RIL.
+
+** GENERIC
+
+*** adapting ast_generic.ml to new languages: Go, PHP, Java.
+
+*** new generic naming_ast.ml to factorize naming across multiple languages
+right now supports mostly Python and Go though.
+
+*** started basic il.ml, for a generic Intermediate Language better
+suited for complex static analysis (a mix between CIL/RIL/...).
+
+** c++
+
+*** significant improvments to C++ parser, handle many c++11 features:
+foreach, lambda, &&, etc.
+
+*** switch to better cst_cpp.ml following consistent wrap technique
+like for the other languages.
+
+** java
+
+*** significant improvments to the java parser, handle many recent Java 9
+features
+
+** misc
+
+*** started using dypgen and menhir code generators instead of just ocamlyacc
+ported the Javascript, C++, and OCaml grammar to menhir 
+
+*** removed dependency to camlp4 so can be used with recent OCaml
+
+* -----------------------------------------------------------
+
+* 0.39 (Q4 2019) (real Python parser, a generic AST, a generic sgrep/scheck)
+10 years of Pfff! Started in November 2009 (while at Facebook).
+
+** big split! move sgrep/spatch, codemap, codegraph, the lang_xxx bytecode
+related, mini, and scheck in separate repositories
+either under github.com/returntocorp (pfff, sgrep, check_generic) 
+or under github.com/aryx
+
+** introducing ast_generic.ml
+a generic AST helping to factorize AST/visitor-based analysis,
+but now also CFG/DFG-based analysis, across multiple languages.
+
+** introducing lang_skip/
+basic lexer and highlighter.
+
+** introducing lang_GENERIC/
+to factorize analysis on generic AST (e.g., control flow graph).
+port control flow graph of PHP to AST generic
+(and unreachable statement check)
+port data flow analysis of PHP to AST generic
+(and useless assignment check).
+
+** introducing lang_FUZZY/
+to gather all fuzzy parsing code.
+
+** python
+
+*** use a real parser, based on ocaml-pythonlib, and extend
+to fully support Python3 (especially type annotations)
+
+*** AST-based highlighter and later tag names to
+differentiate imported modules, entities, locals, params, globals!
+semantic highlighting!
+
+** sgrep
+
+*** add support for AST generic to sgrep precisely over Python, Javascript,
+C, and Java.
+
+*** resolve names in sgrep, so can look for original function
+and sgrep will find aliases.
+Support for Python only for now (Javascript should be similar).
+
+*** basic handling of '...' between statements!
+the PHP version of sgrep never had that! 
+(coccinelle had though, and even better with working on the CFG).
+
+** scheck
+
+*** add support for AST generic to factorize checks over multiple langages,
+e.g., unreachable statement detection using a generic control flow graph.
+
+* 0.38 (Q3 2019) (a real AST for Javascript)
+
+** javascript
+
+*** better AST JS builder thanks to transpiler below
+
+*** poor's man transpiler
+transpile JSX, patterns, generators, just enough for codegraph
+to work on most node_modules/
+
+** ocaml
+
+*** handle {| |} string literals
+
+* 0.37 (Q2 2019) (new OPAM release, better JS parser for ES6)
+
+** sgrep
+
+*** a new -json option to output results in a JSON format
+(for r2c)
+
+** javascript
+
+*** update parser to handle ES6 features, and a few ES7-ES9 features
+handle far more code. Far more robust Javascript parser.
+
+*** partial support for Typescript
+
+*** better Automatic Semicolon Insertion algorithm
+do it both via error recovery as stated in the spec,
+and by using a fix_token parsing hack strategy when needed.
+
+*** a real abstract syntax tree with simplified Javascript code
+
+*** basic codegraph for toplevel entities handling JS modules
+
+*** AST-based highlighter with different colors for locals, params
+and globals 
+
+** new OPAM release
+(I need some of the new code from pfff in efuns,
+which I also want to release in OPAM)
+
+** internals
+
+*** factorized flag_parsing_xxx.ml
+
+*** removed support for OPA (lang_opa/)
+
+* 0.36 (Q1 2019) (port to OCaml 4.07, switch to OPAM and cairo2)
+
+** ocaml
+
+*** update graph_code_cmt.ml to handle ocaml 4.07 (partial)
+
+** codemap
+
+*** fix the completion dialog box and colorize entities like in the code
+
+** internals
+
+*** reduced the number of lookup failures when building the codegraph for pfff
+
+*** remove battery_included, rely on OPAM now
+
+*** switch to cairo2
+(cairo was not working anymore with opam 2.0.2 or ocaml > 4.06)
+
+* -----------------------------------------------------------
+
+* 0.35 (Q3 2018) (support for Windows)
+
+** You can now compile and run codemap, codegraph, etc. under Windows
+thanks to Cygwin and Cygwin/X. See install_windows.txt.
+(I had to port pfff to Windows after I bought the Surface book 2)
+
+** ocaml
+
+*** partial support for attributes 
+enough to recognize most attributes in the stdlib/ and to colorize
+them in codemap and efuns
+
+** noweb
+
+*** better coloring (partially because I now use more the fuzzy AST)
+
+** internals
+
+*** use of merlin (via Efuns)
+
+*** factorized make install-libs
+
+* 0.34 (Q2 2018) (codegraph_build, going towards being OPAM friendly)
+
+** introduce codegraph_build
+extracted from codegraph, to avoid dependencies to GUI
+
+*** added a -to_json option for people to easily play with the dependencies
+without having to know ocaml
+
+** internals
+
+*** code reorg to depend less on battery included libs and more on OPAM libs
+
+*** adapted to ocaml 4.02.3, especially graph code for .cmt files
+
+* -----------------------------------------------------------
+
+* 0.33 (Q3 2017) (split commons)
+
+** internals
+
+*** split commons/ in many commons_xxx/ directories
+motivated by magicator?
+
+*** fork from facebook/pfff (commit privilege revoked, finally)
+
+* -----------------------------------------------------------
+
+* --- (2016) 
+
+* -----------------------------------------------------------
+
+* 0.32 (Q2 2015) ()
+
+** better coloring for noweb files, give priority to sections over chunks
+
+* 0.31 (Q1 2015) ()
+
+** lpizer (code now moved in syncweb)
+
+*** support for OCaml
+
+* -----------------------------------------------------------
+
+* 0.30 (Q4 2014) (lpizer)
 
 ** introduce lpizer
 
-*** fine grained lpizer with support for C (to automatically
-generate chunks of a literate programs)
+*** fine grained lpizer with support for C 
+(to automatically generate chunks of a literate programs)
 
 * 0.29 (Q3 2014) (datalog for "flowing", codeslicer)
 
@@ -77,8 +334,7 @@ can explore dependencies in emacs source :)
 for graph_code_clang and also graph_code_c
 
 
-* 0.28 (Q2 2014) ((kernel.tex.nw parenthesis))
-extra: kernel.tex.nw
+* 0.28 (Q2 2014) ()
 
 ** codemap
 
@@ -139,7 +395,6 @@ for implicit fields
 use of spatch for ocaml :)
 
 * 0.27 (Q1 2014) ("hypertext" codemap, generalized scheck)
-extra: plan9, kencc
 
 ** codemap
 
@@ -225,7 +480,6 @@ skip list
 * -----------------------------------------------------------
 
 * 0.26 (Q4 2013) (basic OPAM package)
-extra: zamcov part2
 
 ** internal:
 
@@ -465,6 +719,7 @@ good basis then for graph_code_php.ml, new, check_variables_php.ml, etc.
 
 ** introduce lang_opa/
 basic support
+update: removed later
 
 ** introduce type inference for PHP (julien)
 
@@ -549,8 +804,6 @@ complete refactoring of the parser. Far less heuristics techniques.
 Closer to what was described in the CC'09 paper.
 
 * 0.15 (Q1 2011) (html/css parsers, ocsigen try)
-extra: mmm and meh (related to html/css parser)
-extra: zamcov part1 (I was working on php coverage for fb using hphp)
 
 ** introduce web-based source code navigator a la LXR using ocsigen
 first play with ocsigen.
@@ -568,7 +821,6 @@ update: not used
 * -----------------------------------------------------------
 
 * 0.14 (Q4 2010) (layers, spatch php, more language highlighters)
-extra: c-- (and first use of ocamldoc -dotall to visualize soft archi)
 
 ** codemap
 
@@ -624,6 +876,7 @@ based on joust
 ** introducing lang_haskell/
 
 ** introducing lang_python/
+just a lexer-based highlighter. No real parser yet.
 
 ** introducing lang_csharp/
 
@@ -793,10 +1046,10 @@ and moved code from facebook/ to analyze_php/
 *** started to use OUnit.ml !
 unit tests for parsing, analysis, deadcode, callgraph, xdebug
 
-** first work on web gui
-extract and modularize php highlighting logic from gtk gui.
+** first work on web GUI
+extract and modularize php highlighting logic from gtk GUI.
 
-started integrate treemap and web gui.
+started integrate treemap and web GUI.
 
 ** first work on thrift interface to pfff services
 used by web ui of acrichton
@@ -919,8 +1172,8 @@ deadcode analysis v1
 
 * 0.1
 
-** dead: introducing PHP gui (with ocamlgtk/)
-update: superseded by codemap, a fancy gui using cairo and gtk
+** dead: introducing PHP GUI (with ocamlgtk/)
+update: superseded by codemap, a fancy GUI using cairo and gtk
 
 * beta
 
