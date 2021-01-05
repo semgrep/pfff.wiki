@@ -62,14 +62,14 @@ Install
 Click on the "Download Source" button in the top right of this window.
 If you have git installed on your machine you can also do::
 
-    $ git clone https://github.com/facebook/pfff.git --depth=1
+    $ git clone https://github.com/returntocorp/pfff.git --depth=1
 
 Then follow the instructions in ``install.txt`` which 
 essentially tell you to do::
 
    $ ./configure
-   $ make depend
-   $ make; make opt
+   $ opam install . --deps-only
+   $ make
 
 Screenshots
 ------------------
